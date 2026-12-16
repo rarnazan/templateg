@@ -1,0 +1,289 @@
+{
+  "title": "Buz Tüccarı: Sahne Promptları",
+  "subtitle": "Konuşmasız 9:16 2D animasyon · 60 sn · 9 klip · her klip için görsel ve animasyon promptu",
+  "steps": [
+    {
+      "heading": "Proje kartı",
+      "intro": "Buz Tüccarı: konuşmasız, 9:16, 60 saniyelik, 9 kliplik 2D animasyon. Referans videonun tarzında, özgün karakter ve hikâye. Her sahnede görsel prompt ile animasyon promptu birbirinden bağımsız kullanılabilir.",
+      "prompts": [],
+      "lists": [
+        {
+          "title": "Olay akışı",
+          "items": [
+            "Setup: Kavurucu sıcakta herkes altın için nehre koşar.",
+            "Tetikleyici: Tüccar boş arabayla ters yöne, karlı dağa gider; kasaba güler.",
+            "Tırmanış: Dağdan buz getirir; sıcaktan bitkin madenciler altınlarını buza verir.",
+            "Sonuç: Gülen komşu da sıraya girer; altın sandığı tüccarda kalır."
+          ]
+        },
+        {
+          "title": "Sabitler (her promptta tekrarlanır)",
+          "items": [
+            "Karakter: siyah silindir şapka, kıvırcık saç, zümrüt yeşili redingot",
+            "Komşu: gri bıyıklı, melon şapkalı, kareli gömlekli kasap",
+            "Işık: soldan alçak pembe güneş, sağa mavi gölgeler",
+            "Stil: kalın konturlu düz renkli 2D, gradyansız",
+            "Konuşma, anlatıcı, altyazı, ekran yazısı yok"
+          ]
+        },
+        {
+          "title": "Ortamlar (kütüphanede karşılığı olmadığı için yeni tanımlandı)",
+          "items": [
+            "Kasaba ana caddesi: sahne 1–2",
+            "Dağ eteğindeki donmuş göl: sahne 3",
+            "Nehir kıyısı madenci kampı: sahne 4–9"
+          ]
+        }
+      ],
+      "notes": [
+        "Mizah mekanizması: herkesin altın sandığı yerde gerçek değer başka şeydedir; kasabanın alay ettiği ters hamle, aynı kişilerin kuyrukta beklemesiyle nedensel olarak geri döner.",
+        "Klip süreleri: 4 + 6 + 8 + 6 + 6 + 6 + 8 + 6 + 10 = 60 saniye."
+      ]
+    },
+    {
+      "heading": "Sahne 1: Kasaba sıcaktan kavruluyor [00:00–00:04]",
+      "intro": "Olay: Kavurucu sıcakta madenciler kürek ve tavalarıyla nehre koşar; tüccar dükkân verandasında sakin durur.\nKonum: Kasaba ana caddesi › Tüccarın dükkânı önü › Veranda direği\nEtkileşim: Termometre → kırmızı çizgi tepeye fırlar, cam çatlar\nÖnceki sahnenin bitişi: yok",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 1",
+          "duration": "4 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: sınır kasabasının ana caddesi; kuru, toz pembe toprak yol; iki yanda tahta cepheli tek katlı dükkânlar; tüccarın soluk pembe tahta dükkânı, kapı üstünde yazısız boş tahta tabela; dükkân önünde tahta veranda ve direğe asılı büyük termometre; ufukta karlı mavi dağ silueti. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: orta geniş plan, dükkân verandası solda, cadde sağa doğru uzanıyor. An: verandada kollarını kavuşturmuş tüccar sırıtıyor; yanındaki direkteki termometrenin kırmızı çizgisi en tepede, camı çatlamış; caddeden sağa doğru terden sırılsıklam üç madenci kürek ve tavalarıyla koşuyor; havada sıcaklık dalgalanması çizgileri; verandanın altında dili dışarıda soluyan bir köpek."
+        },
+        {
+          "label": "ANİMASYON PROMPT 1",
+          "duration": "4 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: sınır kasabasının ana caddesi; kuru, toz pembe toprak yol; iki yanda tahta cepheli tek katlı dükkânlar; tüccarın soluk pembe tahta dükkânı, kapı üstünde yazısız boş tahta tabela; dükkân önünde tahta veranda ve direğe asılı büyük termometre; ufukta karlı mavi dağ silueti. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: tüccar verandada kollarını kavuşturmuş duruyor, termometre yarıda. Eylem: kırmızı çizgi hızla tepeye fırlar, cam tık diye çatlar. Tepki: terden sırılsıklam madenciler kürek ve tavalarla sağa, nehre doğru koşarak kadrajdan geçer, toz kalkar; köpek soluyarak verandanın altına sürünür. Bitiş: tüccar başını madencilerin tersi yöne, ufuktaki karlı dağa çevirir ve sırıtır. Kamera: sabit orta geniş plan, termometreye hızlı küçük yakınlaşma ve geri. Süre: 4 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; termometrede okunur sayı veya derece işareti.",
+        "Bitiş durumu: Tüccar verandada, başı karlı dağa dönük, sırıtıyor; termometre çatlak."
+      ]
+    },
+    {
+      "heading": "Sahne 2: Herkesin tersine, dağa doğru [00:04–00:10]",
+      "intro": "Olay: Tüccar boş bir at arabasına testere, buz maşası ve saman balyaları yükleyip dağa doğru yola çıkar; komşu gülmekten kırılır.\nKonum: Kasaba ana caddesi › Cadde ortası › Dükkânın önündeki toprak yol\nEtkileşim: Boş tahta araba → tüccar arabayı ipinden çekerek dağa yürür\nÖnceki sahnenin bitişi: Tüccar verandada, başı karlı dağa dönük, sırıtıyor; termometre çatlak.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 2",
+          "duration": "6 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Komşu: yuvarlak gövdeli kasap; kalın gri bıyık, küçük kahverengi melon şapka, mavi kareli gömlek, beyaz önlük. Her görünüşte aynı tasarım. Ortam: sınır kasabasının ana caddesi; kuru, toz pembe toprak yol; iki yanda tahta cepheli tek katlı dükkânlar; tüccarın soluk pembe tahta dükkânı, kapı üstünde yazısız boş tahta tabela; dükkân önünde tahta veranda ve direğe asılı büyük termometre; ufukta karlı mavi dağ silueti. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: orta plan, cadde derinlemesine, ufukta karlı dağ. An: tüccar sırtında uzun bir testere, elinde ipiyle çektiği boş tahta araba; arabada iki saman balyası ve demir buz maşası; ufuktaki karlı dağa doğru yürüyor; solda komşunun dükkân verandasında kasap komşu karnını tutmuş, ağzı kocaman açık gülüyor ve tüccarı işaret ediyor; arka planda başka madenciler ters yöne, nehre gidiyor."
+        },
+        {
+          "label": "ANİMASYON PROMPT 2",
+          "duration": "6 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Komşu: yuvarlak gövdeli kasap; kalın gri bıyık, küçük kahverengi melon şapka, mavi kareli gömlek, beyaz önlük. Her görünüşte aynı tasarım. Ortam: sınır kasabasının ana caddesi; kuru, toz pembe toprak yol; iki yanda tahta cepheli tek katlı dükkânlar; tüccarın soluk pembe tahta dükkânı, kapı üstünde yazısız boş tahta tabela; dükkân önünde tahta veranda ve direğe asılı büyük termometre; ufukta karlı mavi dağ silueti. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: tüccar verandadan iner, arabanın ipini omzuna alır. Eylem: boş arabayı tıngırdatarak çeker, madencilerin ters yönünde dağa yürür. Tepki: komşu verandada onu görür, işaret eder, karnını tutup sessizce kahkahayla sarsılır, melon şapkası zıplar. Bitiş: tüccar arkasına bakmadan şapkasını hafifçe kaldırarak selam verir ve dağ yoluna saparak küçülür. Kamera: orta plan; tüccarı arkadan takip eden yavaş dolly, sonunda komşuya kısa pan. Süre: 6 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; komşunun kahkahasında görünen söz veya ses balonu; konuşur gibi ağız hareketi.",
+        "Bitiş durumu: Tüccar boş arabayla dağ yolunda uzaklaşıyor; komşu verandada hâlâ gülüyor."
+      ]
+    },
+    {
+      "heading": "Sahne 3: Donmuş gölde buz kesmek [00:10–00:18]",
+      "intro": "Olay: Tüccar donmuş gölde testereyle büyük buz blokları keser, maşayla arabaya taşıyıp samanla örter.\nKonum: Dağ eteği › Donmuş göl › Göl kıyısına yakın buz yüzeyi\nEtkileşim: Buz bloğu → testereyle kesilir, maşayla arabaya kaldırılır, samanla örtülür\nÖnceki sahnenin bitişi: Tüccar boş arabayla dağ yolunda uzaklaşıyor; komşu verandada hâlâ gülüyor.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 3",
+          "duration": "8 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: dağ eteğindeki donmuş göl; kalın, açık camgöbeği buz tabakası; kıyıda karlı koyu mavi çam ağaçları ve kar yığınları; arkada karlı mavi zirveler. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: orta plan, araba sağ kıyıda, tüccar buzun ortasında. An: tüccar dizinin üstüne çökmüş, uzun testereyle buzdan parlak camgöbeği bir blok kesiyor; nefesi beyaz buhar; arkasında kıyıda araba, içinde üst üste dizilmiş üç buz bloğu ve aralarında altın sarısı saman; buz kırıntıları havada parlıyor."
+        },
+        {
+          "label": "ANİMASYON PROMPT 3",
+          "duration": "8 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: dağ eteğindeki donmuş göl; kalın, açık camgöbeği buz tabakası; kıyıda karlı koyu mavi çam ağaçları ve kar yığınları; arkada karlı mavi zirveler. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: tüccar buzun ortasında, testere buzda. Eylem: ileri geri testereyle bloğu keser, blok çıt diye ayrılır; maşayla bloğu kaldırır, ağırlıktan dizleri bükülür, kıyıdaki arabaya taşır. Tepki: bloğu diğerlerinin üstüne yerleştirir, üstüne kucak dolusu saman serper, ellerini birbirine vurup buhar üfler. Bitiş: dolu arabanın ipini omzuna alır, kasabaya dönük durur. Kamera: orta plan; kesimde testereye yakın plan, sonra arabaya doğru pan. Süre: 8 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; gerçekçi buz kırılma efekti; mavi dışında renkli gölge.",
+        "Bitiş durumu: Saman örtülü buz dolu araba hazır; tüccar ipi omzunda, kasabaya dönük."
+      ]
+    },
+    {
+      "heading": "Sahne 4: Nehirde sıcaktan bitkin madenciler [00:18–00:24]",
+      "intro": "Olay: Madenciler sıcaktan erimiş gibi; altın tavalarında birkaç pul var ama ayakta duracak halleri yok.\nKonum: Nehir kıyısı kampı › Sığ su kenarı › Altın yıkama noktası\nEtkileşim: Altın tavası → madenci tavayla kendini yelpazeler\nÖnceki sahnenin bitişi: Saman örtülü buz dolu araba hazır; tüccar ipi omzunda, kasabaya dönük.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 4",
+          "duration": "6 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: orta geniş plan, nehir solda, çakıllı kıyı ve çadırlar sağda. An: çakıllı kıyıda üç madenci: biri suya diz çökmüş, tavasında üç küçük altın pul var ama başı öne düşmüş; biri tavayla kendini yelpazeliyor; biri matarasından içiyor, matarasından buhar tütüyor; hepsi sırılsıklam terli; kıyıda dağınık kürekler; sıcaklık dalgası çizgileri."
+        },
+        {
+          "label": "ANİMASYON PROMPT 4",
+          "duration": "6 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: madenciler tavalarını yıkıyor. Eylem: biri tavada altın pulu görür ama sevinemeden yorgunluktan sırtüstü çakıla düşer; diğeri tavayla yelpazelenir. Tepki: üçüncüsü mataradan içer, su sıcak olduğu için yüzünü buruşturup suyu tükürür, matara buhar tüter. Bitiş: üçü de çakılda yarı baygın, başları yukarı yokuşa dönük. Kamera: orta geniş plan, yavaş soldan sağa pan. Süre: 6 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; tüccarın bu sahnede görünmesi; kan, gerçek bayılma veya ağır sağlık sorunu imgesi.",
+        "Bitiş durumu: Üç madenci çakılda yarı baygın, başları yokuşa dönük."
+      ]
+    },
+    {
+      "heading": "Sahne 5: Saman açılıyor: buz! [00:24–00:30]",
+      "intro": "Olay: Tüccarın arabası kampa girer; samanı çekince parlak buz bloğu ortaya çıkar, soğuk buhar yayılır.\nKonum: Nehir kıyısı kampı › Kampın giriş yokuşu › Arabanın yanı\nEtkileşim: Saman örtüsü → tüccar samanı tek hareketle çeker, buz bloğu parlar\nÖnceki sahnenin bitişi: Üç madenci çakılda yarı baygın, başları yokuşa dönük.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 5",
+          "duration": "6 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: orta plan, araba kadraj ortasında, madenciler ön planda arkadan. An: tüccar arabanın yanında, samanı bir çırpıda çekmiş, havada saman uçuşuyor; arabada parlak camgöbeği buz bloğu, etrafında beyaz soğuk buhar; ön planda madencilerin başları aynı anda bloğa dönmüş, gözleri kocaman, ağızları açık."
+        },
+        {
+          "label": "ANİMASYON PROMPT 5",
+          "duration": "6 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: araba yokuştan inip kampta durur. Eylem: tüccar samanı tek hareketle çeker, buz bloğu güneşte parlar, soğuk buhar yere yayılır. Tepki: buhar madencilere ulaşınca üçünün başı aynı anda bloğa döner, gözleri parlar, yavaşça doğrulurlar. Bitiş: tüccar arabanın önüne küçük bir tahta tezgâh ve iki kefeli pirinç terazi koyar. Kamera: orta plan; buz bloğuna hızlı push-in, sonra madencilere ters açı. Süre: 6 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; buz bloğunun üstünde yazı veya marka.",
+        "Bitiş durumu: Araba yanında küçük tezgâh ve iki kefeli terazi; madenciler doğrulmuş, buza bakıyor."
+      ]
+    },
+    {
+      "heading": "Sahne 6: İlk takas: altına buz [00:30–00:36]",
+      "intro": "Olay: Bir madenci bozuk para uzatır, tüccar başını sallar ve teraziyi gösterir; madenci altın pulunu koyar, buzlu suyu alır.\nKonum: Nehir kıyısı kampı › Arabanın önü › Tahta tezgâh\nEtkileşim: İki kefeli terazi → bir kefeye altın pul, diğerine buz parçası\nÖnceki sahnenin bitişi: Araba yanında küçük tezgâh ve iki kefeli terazi; madenciler doğrulmuş, buza bakıyor.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 6",
+          "duration": "6 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: tezgâh hizasında yakın orta plan; terazi ön planda. An: tezgâhta pirinç terazi: sol kefede küçük parlak altın pulu, sağ kefede camgöbeği buz parçası; tüccar sırıtarak buz parçasını teneke bardağa bırakıyor; karşısında terli madenci bardağa uzanıyor, dudakları kuru."
+        },
+        {
+          "label": "ANİMASYON PROMPT 6",
+          "duration": "6 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: madenci titreyen elinde bozuk paralar uzatır. Eylem: tüccar başını yavaşça iki yana sallar, parmağıyla teraziyi gösterir; madenci tavasından altın pulunu sol kefeye koyar, tüccar sağ kefeye buz parçasını koyar, terazi dengelenir. Tepki: tüccar buzu teneke bardaktaki suya atar; madenci tek yudumda içer, gözleri kapanır, vücudundan buhar yükselir, yüzü mutlulukla gevşer. Bitiş: altın pulu tüccarın sandığına düşer. Kamera: yakın orta plan; teraziye insert, madencinin yüzüne yakın plan. Süre: 6 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; okunur fiyat, sayı veya para birimi; konuşur gibi ağız hareketi.",
+        "Bitiş durumu: İlk altın sandıkta; mutlu madenci kenara çekiliyor, diğerleri izliyor."
+      ]
+    },
+    {
+      "heading": "Sahne 7: Kuyruk nehir boyunca uzuyor [00:36–00:44]",
+      "intro": "Olay: Bütün madenciler küreklerini bırakıp tezgâha koşar; kuyruk nehir boyunca uzar, sandıktaki altın yığını büyür.\nKonum: Nehir kıyısı kampı › Tezgâhtan nehir boyunca uzanan kıyı › Kuyruk\nEtkileşim: Altın sandığı → her takasta altın pulu düşer, yığın yükselir\nÖnceki sahnenin bitişi: İlk altın sandıkta; mutlu madenci kenara çekiliyor, diğerleri izliyor.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 7",
+          "duration": "8 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: yüksek açılı geniş plan, tezgâh altta, kuyruk nehir boyunca yukarı kıvrılıyor. An: yukarıdan geniş plan: tezgâhta tüccar, önünde nehir kıyısı boyunca yılan gibi kıvrılan uzun madenci kuyruğu; kıyıda bırakılmış kürekler ve tavalar; tüccarın yanındaki açık tahta sandıkta parlayan altın pulu yığını."
+        },
+        {
+          "label": "ANİMASYON PROMPT 7",
+          "duration": "8 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: madenciler kürekleri ellerinde izliyor. Eylem: biri küreğini atar ve koşar, ardından hepsi küreklerini fırlatıp tezgâha koşar, toz kalkar, kuyruk nehir boyunca uzar. Tepki: hızlı takas tekrarları: altın kefeye, buz bardağa, mutlu madenci; her takasta sandıktaki altın yığını biraz daha yükselir. Bitiş: kamera sandığa iner, altınlar kenarından taşmak üzere. Kamera: geniş plandan sandığa yavaş crane-down; birkaç hızlı takas insertiyle. Süre: 8 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; kuyrukta tek tip kopyalanmış karakterler; ekstra mekân öğesi.",
+        "Bitiş durumu: Sandık neredeyse dolu; kuyruğun sonuna yeni biri yaklaşıyor."
+      ]
+    },
+    {
+      "heading": "Sahne 8: Gülen komşu kuyruğun sonunda [00:44–00:50]",
+      "intro": "Olay: Sabah gülen kasap komşu terden sırılsıklam kuyruğa girer, utanarak altın uzatır; tüccar ona en küçük buz parçasını verir.\nKonum: Nehir kıyısı kampı › Tezgâhın önü › Terazi\nEtkileşim: Buz kırıntısı → tüccar maşayla minicik bir parça kopartıp kefeye koyar\nÖnceki sahnenin bitişi: Sandık neredeyse dolu; kuyruğun sonuna yeni biri yaklaşıyor.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 8",
+          "duration": "6 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Komşu: yuvarlak gövdeli kasap; kalın gri bıyık, küçük kahverengi melon şapka, mavi kareli gömlek, beyaz önlük. Her görünüşte aynı tasarım. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: omuz üstünden çapraz yakın planlar; terazi ortada. An: tezgâh önünde terden sırılsıklam kasap komşu, melon şapkası eğri, mahcup gülümsemeyle avucundaki koca altın külçeyi uzatıyor; tüccar yarı kapalı gözlerle sırıtıyor, maşanın ucunda bezelye kadar minicik buz kırıntısı tutuyor."
+        },
+        {
+          "label": "ANİMASYON PROMPT 8",
+          "duration": "6 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Komşu: yuvarlak gövdeli kasap; kalın gri bıyık, küçük kahverengi melon şapka, mavi kareli gömlek, beyaz önlük. Her görünüşte aynı tasarım. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: komşu sırası gelince öne çıkar, mendille alnını siler. Eylem: utanarak koca altın külçesini kefeye koyar, terazi yere çarpar gibi iner. Tepki: tüccar ona uzun uzun bakar, maşayla bloktan minicik bir kırıntı kopartıp öbür kefeye koyar; komşunun gözleri kocaman açılır, bıyığı sarkar, sonra omuz silkip kırıntıyı diline koyar ve rahatlar. Bitiş: tüccar külçeyi sandığa bırakır. Kamera: çapraz yakın planlar; kırıntıya macro insert. Süre: 6 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; komşunun öfkeyle bağırması; konuşur gibi ağız hareketi.",
+        "Bitiş durumu: Külçe sandıkta; komşu kırıntıyı emerek kenara çekiliyor; buz bloğu küçülmüş."
+      ]
+    },
+    {
+      "heading": "Sahne 9: Final: gerçek hazine buzdu [00:50–01:00]",
+      "intro": "Olay: Akşamüstü madenciler güneşin altında yeniden kazarken tüccar şemsiyesinin gölgesinde ayakları buz kovasında oturur; son buzu kendi bardağına atıp kadeh kaldırır.\nKonum: Nehir kıyısı kampı › Arabanın üstü › Şemsiye gölgesi\nEtkileşim: Son buz parçası → tüccar kendi bardağına bırakır, bardağı kameraya kaldırır\nÖnceki sahnenin bitişi: Külçe sandıkta; komşu kırıntıyı emerek kenara çekiliyor; buz bloğu küçülmüş.",
+      "prompts": [
+        {
+          "label": "GÖRSEL PROMPT 9",
+          "duration": "10 sn klip",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Kamera: orta plandan geniş plana yavaş geri çekilme (pull-back). An: tüccar arabanın üstünde pembe çizgili bir şemsiyenin altında oturuyor, çıplak ayakları buz parçalı tahta kovada; yanında ağzına kadar altın dolu sandık parlıyor; elindeki bardağa son buz parçasını bırakıyor; arka planda nehir kıyısında madenciler güneş altında yeniden kazıyor, tavaları boş."
+        },
+        {
+          "label": "ANİMASYON PROMPT 9",
+          "duration": "10 saniye",
+          "placeholder_hint": "",
+          "text": "Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği. Ortam ve tüm nesneler de aynı 2D stilde çizilir. Format: 9:16 dikey. Hareket: Başlangıç: tüccar şemsiye altında, ayakları buz kovasında, yanında dolu sandık. Eylem: maşayla son buz parçasını alır, kendi bardağına bırakır, bardak buğulanır. Tepki: kamera geri çekilir; arka planda madenciler güneşte terleyerek kazıyor, boş tavalarını sallıyor. Bitiş: tüccar bardağını kameraya doğru kaldırır, tek kaşını kaldırıp sırıtır ve göz kırpar; kare bu pozda durur. Kamera: orta plan → geniş plana yavaş pull-back; sonda tüccarın yüzüne hafif push-in. Süre: 10 saniye. Her karede akıcı hareket, abartılı squash-and-stretch. Ses, müzik, konuşma, anlatıcı ve altyazı yok."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Kaçınılacaklar: konuşma, konuşan ağız, anlatıcı, konuşma/düşünce balonu; ekranda yazı, altyazı, tabela yazısı, sayı veya logo; gerçekçi fotoğraf dokusu, 3D görünüm, gradyan gölge; karakterin renk, oran veya yüz değişimi; ışık yönünün değişmesi; planda olmayan ekstra karakter veya mekân öğesi; okunur yazı veya 'SON' yazısı; güneşin yönünün sağa kayması.",
+        "Bitiş durumu: Tüccar bardağını kameraya kaldırmış, göz kırpıyor; kare donuyor (video sonu)."
+      ]
+    },
+    {
+      "heading": "Kurgu notları",
+      "intro": "",
+      "prompts": [],
+      "lists": [],
+      "notes": [
+        "1→2: termometre çatlağından caddeye düz kesme; tüccarın başını dağa çevirmesi bir sonraki yürüyüşü bağlar.",
+        "2→3: tüccar dağ yolunda küçülürken karlı zirveye eşleşmeli kesme (match cut).",
+        "3→4: buz soğuğundan nehir kıyısının sıcaklık dalgalarına sert kesme; kontrast hikâyeyi yazısız anlatır.",
+        "4→5: madencilerin yokuşa dönük bakışından araba girişine bakış kesmesi.",
+        "6→7: sandığa düşen ilk altından kuyruğun yüksek açısına geçiş.",
+        "9: son pozda 1 saniye dondurma; döngü için ilk sahnenin termometresine kesilebilir.",
+        "Ses efekti ve müzik bu pakette yok; istenirse ayrıca önerilir."
+      ]
+    },
+    {
+      "heading": "Kalite kontrol",
+      "intro": "",
+      "prompts": [],
+      "lists": [
+        {
+          "title": "",
+          "items": [
+            "✓ Her klip 4/6/8/10 sn; toplam 60 sn",
+            "✓ Karakter, komşu, ışık ve stil her promptta aynı",
+            "✓ Görsel ve animasyon promptları aynı anı anlatıyor",
+            "✓ Her sahnede konum katmanları ve etkileşim nesnesi var",
+            "✓ Her sahne öncekinin bitişinden devam ediyor",
+            "✓ Kaçınılacaklar her sahnede var",
+            "✓ Konuşma, anlatıcı, balon, ekran yazısı yok",
+            "✓ Animasyon promptlarında ses veya yazı talimatı yok",
+            "✓ Özgün hikâye; tarihî tarih veya rakam iddiası yok"
+          ]
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "footer": "Promptları sırayla görsel araca, ardından aynı karakter referansıyla video aracına verin."
+}
