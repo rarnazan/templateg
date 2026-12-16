@@ -41,6 +41,42 @@
       ]
     },
     {
+      "heading": "Adım 0: Karakter referans görselleri",
+      "intro": "Sahnelerden önce bu iki referans sayfasını üretin. Beğendiğiniz sonucu her sahnenin görsel ve animasyon promptuna karakter referansı olarak ekleyin; böylece yüz, kostüm ve oranlar klipler boyunca aynı kalır.",
+      "prompts": [
+        {
+          "label": "REFERANS GÖRSEL: TÜCCAR",
+          "duration": "16:9 model sheet",
+          "placeholder_hint": "",
+          "text": "Karakter referans sayfası (model sheet). Karakter: ince uzun genç tüccar; kısa siyah silindir şapka, omuzlarına kadar dağınık kıvırcık siyah saç, ince bıyık ve uzun favoriler, yarı kapalı kendinden emin gözler, tek yana kayık sırıtış; uzun zümrüt yeşili redingot, siyah yelek, beyaz yakalı gömlek, gri pantolon, siyah botlar. Her klipte aynı oran, renk ve yüz. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı. Düz, açık krem arka plan; sahne, ortam ve gölge düşen zemin yok. Üst sıra: aynı karakter tam boy, nötr duruşta, kollar hafifçe yana açık, dört açıdan: önden, 3/4 önden, yandan (profil), arkadan; dört figür aynı boyda ve aynı ölçekte, yan yana. Alt sıra: aynı yüzün omuzdan yakın planı, beş ifadeyle: kendinden emin sırıtış, tek kaş kalkık göz kırpma, sessiz kahkaha, şaşkınlık, rahatlamış gülümseme. Sağ alt köşede ayrı nesneler: siyah silindir şapka, demir buz maşası, uzun testere. Tüm çizimler aynı çizgi kalınlığı ve renklerle. Ekranda yazı, etiket, ok, renk kodu veya logo yok. Format: 16:9 yatay."
+        },
+        {
+          "label": "REFERENCE IMAGE: TÜCCAR (EN)",
+          "duration": "16:9 model sheet",
+          "placeholder_hint": "",
+          "text": "Character reference sheet (model sheet). Character: a tall, thin young merchant; short black top hat, messy curly black hair down to his shoulders, thin mustache and long sideburns, confident half-closed eyes, lopsided smirk; long emerald-green frock coat, black waistcoat, white-collared shirt, grey trousers, black boots. Same proportions, colors and face in every clip. Style: hand-drawn flat-color 2D cartoon with thick, slightly wobbly black outlines; flat shadow shapes with no gradients; palette of dusty pink, cobalt blue and emerald green, golden yellow accents. Flat, light cream background; no scene, setting or cast ground shadow. Top row: the same character full body in a neutral pose, arms slightly away from the body, from four angles: front, three-quarter front, side (profile), back; all four figures the same height and scale, side by side. Bottom row: shoulder-up close-ups of the same face with five expressions: confident smirk, one raised eyebrow with a wink, silent laugh, surprise, relieved smile. Separate props in the bottom right corner: black top hat, iron ice tongs, long saw. All drawings with the same line weight and colors. No text, labels, arrows, color codes or logos. Format: 16:9 horizontal."
+        },
+        {
+          "label": "REFERANS GÖRSEL: KOMŞU (KASAP)",
+          "duration": "16:9 model sheet",
+          "placeholder_hint": "",
+          "text": "Karakter referans sayfası (model sheet). Komşu: yuvarlak gövdeli kasap; kalın gri bıyık, küçük kahverengi melon şapka, mavi kareli gömlek, beyaz önlük. Her görünüşte aynı tasarım. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı. Düz, açık krem arka plan; sahne, ortam ve gölge düşen zemin yok. Üst sıra: aynı karakter tam boy, nötr duruşta, dört açıdan: önden, 3/4 önden, yandan (profil), arkadan; dört figür aynı boyda ve aynı ölçekte, yan yana. Alt sıra: aynı yüzün omuzdan yakın planı, dört ifadeyle: karnını tutarak sessiz kahkaha, terli ve bitkin, mahcup gülümseme, gözleri kocaman açılmış şaşkınlık. Sağ alt köşede ayrı nesneler: kahverengi melon şapka, beyaz mendil, iri altın külçe. Tüm çizimler aynı çizgi kalınlığı ve renklerle. Ekranda yazı, etiket, ok, renk kodu veya logo yok. Format: 16:9 yatay."
+        },
+        {
+          "label": "REFERENCE IMAGE: KOMŞU (KASAP) (EN)",
+          "duration": "16:9 model sheet",
+          "placeholder_hint": "",
+          "text": "Character reference sheet (model sheet). Neighbor: a round-bodied butcher; thick grey mustache, small brown bowler hat, blue checkered shirt, white apron. Same design in every appearance. Style: hand-drawn flat-color 2D cartoon with thick, slightly wobbly black outlines; flat shadow shapes with no gradients; palette of dusty pink, cobalt blue and emerald green, golden yellow accents. Flat, light cream background; no scene, setting or cast ground shadow. Top row: the same character full body in a neutral pose, from four angles: front, three-quarter front, side (profile), back; all four figures the same height and scale, side by side. Bottom row: shoulder-up close-ups of the same face with four expressions: silent laugh holding his belly, sweaty and exhausted, sheepish smile, wide-eyed surprise. Separate props in the bottom right corner: brown bowler hat, white handkerchief, big gold nugget. All drawings with the same line weight and colors. No text, labels, arrows, color codes or logos. Format: 16:9 horizontal."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Komşu yalnızca sahne 2 ve 8'de görünür; bu sahnelerde iki referansı birlikte verin.",
+        "Referans sayfası bilerek 16:9 yatay: dört açı yan yana sığsın diye. Sahneler 9:16 dikey kalır.",
+        "Aracınız karakter referansı (character reference / image reference) destekliyorsa tam sayfayı değil, önden tam boy figürü kırpıp vermek çoğu zaman daha iyi sonuç verir."
+      ]
+    },
+    {
       "heading": "Sahne 1: Kasaba sıcaktan kavruluyor [00:00–00:04]",
       "intro": "Olay: Kavurucu sıcakta madenciler kürek ve tavalarıyla nehre koşar; tüccar dükkân verandasında sakin durur.\nKonum: Kasaba ana caddesi › Tüccarın dükkânı önü › Veranda direği\nEtkileşim: Termometre → kırmızı çizgi tepeye fırlar, cam çatlar\nÖnceki sahnenin bitişi: yok",
       "prompts": [
@@ -448,6 +484,7 @@
             "✓ Her sahnede konum katmanları ve etkileşim nesnesi var",
             "✓ Her sahne öncekinin bitişinden devam ediyor",
             "✓ Kaçınılacaklar her sahnede var",
+            "✓ Tüccar ve komşu için TR + EN referans görsel promptu var",
             "✓ Konuşma, anlatıcı, balon, ekran yazısı yok",
             "✓ Animasyon promptlarında ses veya yazı talimatı yok",
             "✓ Özgün hikâye; tarihî tarih veya rakam iddiası yok"
