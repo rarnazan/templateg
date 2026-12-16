@@ -1,0 +1,85 @@
+name: Video → PDF
+
+on:
+  # 1) Actions sekmesinden "Run workflow" → video linkini yapıştır
+  workflow_dispatch:
+    inputs:
+      video_url:
+        description: "Video linki (YouTube, Drive doğrudan link, .mp4 URL)"
+        required: true
+      note:
+        description: "Claude'a ek talimat (isteğe bağlı)"
+        required: false
+        default: ""
+      language:
+        description: "Konuşma dili (tr / en / boş = otomatik)"
+        required: false
+        default: ""
+  # 2) inbox/ klasörüne video yükle (100 MB altı) → otomatik çalışır
+  push:
+    paths:
+      - "inbox/**.mp4"
+      - "inbox/**.mov"
+      - "inbox/**.webm"
+      - "inbox/**.mkv"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: ffmpeg kur
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Bağımlılıklar
+        run: pip install -r requirements.txt
+
+      - name: Kaynağı belirle
+        id: src
+        env:
+          VIDEO_URL: ${{ inputs.video_url }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "source=$VIDEO_URL" >> "$GITHUB_OUTPUT"
+          else
+            f=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} -- inbox | grep -Ei '\.(mp4|mov|webm|mkv)$' | head -1)
+            echo "source=$f" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Video → PDF
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'claude-sonnet-5-5' }}
+          SRC: ${{ steps.src.outputs.source }}
+          NOTE: ${{ inputs.note }}
+          VLANG: ${{ inputs.language }}
+        run: |
+          if [ -n "$VLANG" ]; then
+            python -m video2pdf.cli "$SRC" --lang "$VLANG" --note "$NOTE"
+          else
+            python -m video2pdf.cli "$SRC" --note "$NOTE"
+          fi
+
+      - name: PDF'i indirilebilir yap
+        uses: actions/upload-artifact@v4
+        with:
+          name: rehber-pdf
+          path: output/*
+
+      - name: PDF'i repoya kaydet
+        run: |
+          git config user.name "video2pdf-bot"
+          git config user.email "video2pdf-bot@users.noreply.github.com"
+          git add output/
+          git commit -m "Yeni rehber PDF" || echo "Değişiklik yok"
+          git push

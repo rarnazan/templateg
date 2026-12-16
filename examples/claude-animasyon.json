@@ -1,0 +1,133 @@
+{
+  "title": "Claude İle Animasyonlar Yap",
+  "subtitle": "Erkan, tüm promptları sıralı şekilde dizmiştir.",
+  "steps": [
+    {
+      "heading": "Adım 1: Claude Code'u aç",
+      "intro": "",
+      "prompts": [],
+      "lists": [],
+      "notes": []
+    },
+    {
+      "heading": "Adım 2: Remotion'ı kur",
+      "intro": "",
+      "prompts": [
+        {
+          "label": "PROMPT 1",
+          "duration": "",
+          "placeholder_hint": "",
+          "text": "I want to make animated videos with code using Remotion. Set everything up for me in this folder.\n1. Check if Node.js is installed. If it isn't, install it.\n2. Create a new Remotion project by running: npx create-video --yes --blank my-film\n3. Go into the my-film folder and install the Remotion agent skills by running: npx remotion skills add\n4. Start the preview by running: npm run dev. Then give me the link to open.\nI'm not a developer, so if you need me to do anything, explain it in simple steps."
+        }
+      ],
+      "lists": [],
+      "notes": []
+    },
+    {
+      "heading": "Adım 3: Claude'a kuralları ve sınırları ver",
+      "intro": "",
+      "prompts": [
+        {
+          "label": "PROMPT 2",
+          "duration": "under a minute",
+          "placeholder_hint": "",
+          "text": "You are the director and animator of my animated YouTube channel. I've attached screenshots for the general feel. Don't copy these characters, we're designing our own. Create a file called CLAUDE.md in the my-film folder with these rules, and follow them for every film we make.\n\nFORMAT: 1920x1080, 30 frames per second, 2 to 3 minutes long, thin black bars top and bottom. No voiceover. Everything is drawn in code in Remotion, no AI video or stock footage.\n\nLOOK: Very dark backgrounds with a thin grey floor line. Side-on view, like a 2D video game. Light only comes from objects in the scene: a lamp, a phone, a street light, the moon, a spotlight. Big soft glows. Props are simple flat shapes with thin, wobbly grey outlines.\n\nCHARACTER: A simple character in a colour you pick yourself, with a big round head and no neck. Dot eyes, one line for each eyebrow and one line for the mouth. Long noodle limbs, no fingers. Most of the emotion comes from the eyebrows.\n\nTHE SHADOW: The same body but pure black and taller, with a glowing outline in an accent colour you pick yourself, and two slit eyes. This is his inner voice. It gets bigger as he gets weaker.\n\nTEXT: Use the Comic Neue font. Narrator lines are small, white and top centre, 8 words maximum, and they fade in and out. The shadow's lines are in the accent colour and appear beside the shadow.\n\nGAME FEEL: A small DAY counter in the top left. Rep counts pop on screen. After Day 1 he gets one visible item and keeps it for the rest of the film. Big hits get speed lines and a flash. When he runs, the city scrolls past behind him.\n\nANIMATION: Everything moves smoothly on every frame, never a slideshow. Squash and stretch. Locked camera, slow push-ins on emotional moments, hard cuts to close-ups of objects. Calm shots hold 4 to 8 seconds, montage shots about 1 second.\n\nTITLE CARD: The last 12 seconds. The film's one word types on letter by letter in big white letters with a wavy accent colour underline. Then one white line, one short accent colour line, then fade to black."
+        }
+      ],
+      "lists": [],
+      "notes": []
+    },
+    {
+      "heading": "Adım 4: Her şeyi test et",
+      "intro": "",
+      "prompts": [
+        {
+          "label": "PROMPT 3",
+          "duration": "",
+          "placeholder_hint": "",
+          "text": "Make me a test 10 second video, with sound effects included. Make the sound effects in code so they're safe to use on YouTube, and add that to the rules in CLAUDE.md."
+        }
+      ],
+      "lists": [],
+      "notes": []
+    },
+    {
+      "heading": "Adım 5: Kendi tarzını oluştur ve konunu seç",
+      "intro": "Önce stilini, sonra konunu belirle.",
+      "prompts": [
+        {
+          "label": "PROMPT 4 — Stilin",
+          "duration": "about 15 minutes",
+          "placeholder_hint": "",
+          "text": "Remake the same 10 seconds, but with 5 entirely different styles of animation. Make one of them pixel art, you choose the other 4."
+        },
+        {
+          "label": "PROMPT 5",
+          "duration": "about 5 minutes",
+          "placeholder_hint": "İlk satırdaki stili kendi seçtiğinle değiştir.",
+          "text": "Watercolour\nis my channel's style from now on. Rewrite the rules in CLAUDE.md around this style, remove anything that no longer fits, and make the rules work for any story."
+        },
+        {
+          "label": "PROMPT 6 — Konun",
+          "duration": "about 10 minutes",
+          "placeholder_hint": "",
+          "text": "This screenshot shows the most popular videos from a channel with a topic I want to cover. Give me 10 ideas for my own 2 to 3 minute animated film on this kind of topic, using my channel's rules. Use different stories from the ones in the screenshot. Each one needs to be easy to understand with no voiceover, just a bit of text on screen. Keep each idea to 2 or 3 lines. If an idea is based on a true story, look it up online so the facts are right."
+        }
+      ],
+      "lists": [
+        {
+          "title": "Bu animasyon stillerini dene",
+          "items": [
+            "Pixel art",
+            "Paper cut-out",
+            "Ink wash",
+            "1930s rubber hose",
+            "3D clay",
+            "Stained glass",
+            "Woodcut print",
+            "Chalk on a blackboard",
+            "Comic book panels",
+            "Shadow puppets",
+            "Blueprint drawings",
+            "Newspaper collage",
+            "Watercolour",
+            "Glassmorphism",
+            "Isometric",
+            "Low poly",
+            "Memphis",
+            "Line art",
+            "Flat design",
+            "Felt and fabric",
+            "Origami",
+            "Retro anime",
+            "Neon line art"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "heading": "Adım 6: İlk videonu yap",
+      "intro": "",
+      "prompts": [
+        {
+          "label": "PROMPT 7",
+          "duration": "scenes about 15 minutes, film about 50 minutes",
+          "placeholder_hint": "",
+          "text": "Make a new film from this idea: [VİDEO FİKRİN]. First, write out the whole story as a list of scenes and show it to me. Don't animate anything until I say go."
+        },
+        {
+          "label": "PROMPT 8",
+          "duration": "about 3 minutes",
+          "placeholder_hint": "",
+          "text": "Make me 3 thumbnails for this film, at 1280x720, using the same characters and style. Keep the text to 3 words or less. Then give me 5 title ideas."
+        }
+      ],
+      "lists": [],
+      "notes": [
+        "Sonraki videon için: en baştan 6. adıma kadar tek tek yeniden gel."
+      ]
+    }
+  ],
+  "footer": "Yapay zeka ile böyle bir kanal büyütme konusunda yardım için: https://www.skool.com/erkan-ve-dostlar-1648"
+}
