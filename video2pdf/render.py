@@ -127,7 +127,8 @@ def render(guide: dict, out_path: Path):
         else:
             story.extend(head)
         for p in prompts:
-            story += [Spacer(1, 8), _prompt_box(p, s, width)]
+            # kutu sayfaya sığıyorsa başlığı metninden ayrı sayfada kalmasın
+            story += [Spacer(1, 8), KeepTogether([_prompt_box(p, s, width)])]
         for lst in step.get("lists") or []:
             story += [Spacer(1, 6), KeepTogether(_list_grid(lst, s, width))]
         for n in step.get("notes") or []:
