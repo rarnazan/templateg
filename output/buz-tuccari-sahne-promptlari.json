@@ -41,7 +41,7 @@
       ]
     },
     {
-      "heading": "Adım 0: Karakter referans görselleri",
+      "heading": "Hazırlık 1: Karakter referans görselleri",
       "intro": "Sahnelerden önce bu iki referans sayfasını üretin. Beğendiğiniz sonucu her sahnenin görsel ve animasyon promptuna karakter referansı olarak ekleyin; böylece yüz, kostüm ve oranlar klipler boyunca aynı kalır.",
       "prompts": [
         {
@@ -74,6 +74,65 @@
         "Komşu yalnızca sahne 2 ve 8'de görünür; bu sahnelerde iki referansı birlikte verin.",
         "Referans sayfası bilerek 16:9 yatay: dört açı yan yana sığsın diye. Sahneler 9:16 dikey kalır.",
         "Aracınız karakter referansı (character reference / image reference) destekliyorsa tam sayfayı değil, önden tam boy figürü kırpıp vermek çoğu zaman daha iyi sonuç verir."
+      ]
+    },
+    {
+      "heading": "Hazırlık 2: Ortam referans görselleri",
+      "intro": "Üç ortamın boş sahne plakalarını üretin. Her sahnede karakter referansının yanına o sahnenin ortam referansını da ekleyin; böylece dükkânlar, nehir ve çadırlar klipler arasında yer değiştirmez, ışık yönü sabit kalır.",
+      "prompts": [
+        {
+          "label": "ORTAM REFERANSI: KASABA ANA CADDESI",
+          "duration": "sahne 1–2",
+          "placeholder_hint": "",
+          "text": "Ortam referans görseli (boş sahne plakası). Ortam: sınır kasabasının ana caddesi; kuru, toz pembe toprak yol; iki yanda tahta cepheli tek katlı dükkânlar; tüccarın soluk pembe tahta dükkânı, kapı üstünde yazısız boş tahta tabela; dükkân önünde tahta veranda ve direğe asılı büyük termometre; ufukta karlı mavi dağ silueti. Termometrenin kırmızı çizgisi yarıda, camı sağlam. Karşıdaki dükkânlardan birinin önünde boş bir tahta veranda. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği; tüm nesneler aynı 2D stilde. Kamera: orta geniş plan, göz hizası; tüccarın dükkânı ve verandası solda, termometreli direk ön planda solda, cadde derinlemesine sağa ve ufka doğru uzanıyor, karlı dağ ufukta ortada. Sahnede hiç insan, hayvan veya karakter yok; at arabası, tezgâh, terazi gibi hareketli eşyalar yok. Ekranda yazı, tabela yazısı, sayı veya logo yok. Format: 9:16 dikey."
+        },
+        {
+          "label": "ENVIRONMENT REFERENCE: KASABA ANA CADDESI (EN)",
+          "duration": "scenes 1–2",
+          "placeholder_hint": "",
+          "text": "Environment reference image (empty background plate). Setting: the main street of a frontier town; dry, dusty pink dirt road; single-story wooden-front shops on both sides; the merchant's pale pink wooden shop with a blank wooden sign (no text) above the door; a wooden porch in front of the shop with a large thermometer hanging on a post; snowy blue mountain silhouette on the horizon. The thermometer's red line is halfway, its glass intact. An empty wooden porch in front of one of the shops across the street. Lighting: low-angle warm pink sunlight from the left, long blue shadows falling to the right; direction and color stay fixed. Style: hand-drawn flat-color 2D cartoon with thick, slightly wobbly black outlines; flat shadow shapes with no gradients; palette of dusty pink, cobalt blue and emerald green, golden yellow accents, pale aqua for ice; all objects in the same 2D style. Camera: medium-wide shot at eye level; the merchant's shop and porch on the left, the thermometer post in the left foreground, the street stretching in depth to the right and toward the horizon, the snowy mountain centered on the horizon. No people, animals or characters in the scene; no movable props such as carts, counters or scales. No text, sign lettering, numbers or logos. Format: 9:16 vertical."
+        },
+        {
+          "label": "ORTAM REFERANSI: DONMUŞ GÖL",
+          "duration": "sahne 3",
+          "placeholder_hint": "",
+          "text": "Ortam referans görseli (boş sahne plakası). Ortam: dağ eteğindeki donmuş göl; kalın, açık camgöbeği buz tabakası; kıyıda karlı koyu mavi çam ağaçları ve kar yığınları; arkada karlı mavi zirveler. Buz yüzeyi kesilmemiş, düz ve parlak; birkaç ince çatlak çizgisi. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği; tüm nesneler aynı 2D stilde. Kamera: orta geniş plan, göz hizası; buz yüzeyi ön planda ve ortada, sağda kar yığınlı kıyı, arkada çamlar ve zirveler. Sahnede hiç insan, hayvan veya karakter yok; at arabası, tezgâh, terazi gibi hareketli eşyalar yok. Ekranda yazı, tabela yazısı, sayı veya logo yok. Format: 9:16 dikey."
+        },
+        {
+          "label": "ENVIRONMENT REFERENCE: DONMUŞ GÖL (EN)",
+          "duration": "scenes 3",
+          "placeholder_hint": "",
+          "text": "Environment reference image (empty background plate). Setting: a frozen lake at the foot of the mountains; thick pale aqua ice sheet; snowy dark blue pine trees and snowdrifts along the shore; snowy blue peaks behind. The ice surface is uncut, flat and shiny, with a few thin crack lines. Lighting: low-angle warm pink sunlight from the left, long blue shadows falling to the right; direction and color stay fixed. Style: hand-drawn flat-color 2D cartoon with thick, slightly wobbly black outlines; flat shadow shapes with no gradients; palette of dusty pink, cobalt blue and emerald green, golden yellow accents, pale aqua for ice; all objects in the same 2D style. Camera: medium-wide shot at eye level; the ice surface in the foreground and center, the snowy shore on the right, pines and peaks behind. No people, animals or characters in the scene; no movable props such as carts, counters or scales. No text, sign lettering, numbers or logos. Format: 9:16 vertical."
+        },
+        {
+          "label": "ORTAM REFERANSI: NEHIR KIYISI MADENCI KAMPI",
+          "duration": "sahne 4–9",
+          "placeholder_hint": "",
+          "text": "Ortam referans görseli (boş sahne plakası). Ortam: nehir kıyısındaki madenci kampı; sığ kobalt mavisi nehir; geniş açık pembe çakıllı kıyı; kıyıda dağınık kazma, kürek ve altın tavaları; birkaç yamalı bez çadır; sağda tahta yıkama oluğu; hiç gölgelik yok. Havada hafif sıcaklık dalgası çizgileri. Işık: alçak açılı sıcak pembe güneş soldan gelir, uzun mavi gölgeler sağa düşer; yön ve renk sabit. Stil: kalın, hafif titrek siyah konturlu, düz renkli el çizimi 2D çizgi film; gradyansız düz gölge lekeleri; palet toz pembe, kobalt mavisi, zümrüt yeşili, vurgu altın sarısı, buz için açık camgöbeği; tüm nesneler aynı 2D stilde. Kamera: orta geniş plan, göz hizası; nehir solda, çakıllı kıyı ve çadırlar sağda, yıkama oluğu sağ kenarda, arkada kampa inen toprak yokuş. Sahnede hiç insan, hayvan veya karakter yok; at arabası, tezgâh, terazi gibi hareketli eşyalar yok. Ekranda yazı, tabela yazısı, sayı veya logo yok. Format: 9:16 dikey."
+        },
+        {
+          "label": "ENVIRONMENT REFERENCE: NEHIR KIYISI MADENCI KAMPI (EN)",
+          "duration": "scenes 4–9",
+          "placeholder_hint": "",
+          "text": "Environment reference image (empty background plate). Setting: a gold miners' camp on a riverbank; shallow cobalt-blue river; wide pale pink pebble shore; picks, shovels and gold pans scattered on the shore; a few patched canvas tents; a wooden sluice box on the right; no shade anywhere. Faint heat-wave lines in the air. Lighting: low-angle warm pink sunlight from the left, long blue shadows falling to the right; direction and color stay fixed. Style: hand-drawn flat-color 2D cartoon with thick, slightly wobbly black outlines; flat shadow shapes with no gradients; palette of dusty pink, cobalt blue and emerald green, golden yellow accents, pale aqua for ice; all objects in the same 2D style. Camera: medium-wide shot at eye level; the river on the left, the pebble shore and tents on the right, the sluice box on the right edge, a dirt slope leading down into the camp in the background. No people, animals or characters in the scene; no movable props such as carts, counters or scales. No text, sign lettering, numbers or logos. Format: 9:16 vertical."
+        }
+      ],
+      "lists": [
+        {
+          "title": "Hangi sahnede hangi referanslar",
+          "items": [
+            "Sahne 1: tüccar + kasaba caddesi",
+            "Sahne 2: tüccar + komşu + kasaba caddesi",
+            "Sahne 3: tüccar + donmuş göl",
+            "Sahne 4: madenci kampı (tüccar yok)",
+            "Sahne 5–7, 9: tüccar + madenci kampı",
+            "Sahne 8: tüccar + komşu + madenci kampı"
+          ]
+        }
+      ],
+      "notes": [
+        "Plakalar bilerek boş: karakterler ve araba, tezgâh, terazi gibi eşyalar sahne promptlarıyla eklenir.",
+        "Ortam plakaları sahnelerle aynı 9:16 dikey formatta ve ana kamera açısında, böylece doğrudan ilk kare olarak da kullanılabilir."
       ]
     },
     {
@@ -485,6 +544,7 @@
             "✓ Her sahne öncekinin bitişinden devam ediyor",
             "✓ Kaçınılacaklar her sahnede var",
             "✓ Tüccar ve komşu için TR + EN referans görsel promptu var",
+            "✓ Üç ortam için TR + EN boş plaka promptu var",
             "✓ Konuşma, anlatıcı, balon, ekran yazısı yok",
             "✓ Animasyon promptlarında ses veya yazı talimatı yok",
             "✓ Özgün hikâye; tarihî tarih veya rakam iddiası yok"
